@@ -1,0 +1,73 @@
+/* ====== Global Page ====== */
+body {
+	background: #1e1e1e;
+	color: #fff;
+	font-family: "JetBrains Mono", monospace;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	margin: 0;
+	height: 100vh;
+	padding-top: 30px;
+}
+
+/* ====== Game Grid ====== */
+.grid {
+	display: grid;
+	gap: 2px;
+	margin: 20px auto;
+	justify-content: center;
+}
+
+/* Each individual cell */
+.cell {
+	width: 25px;
+	height: 25px;
+	background-color: #222;
+	border-radius: 4px;
+	cursor: pointer;
+	transition:
+		background-color 0.1s ease,
+		transform 0.1s ease;
+}
+
+.cell.alive {
+	background-color: limegreen;
+	box-shadow: 0 0 6px 1px limegreen;
+	transform: scale(1.05);
+}
+
+/* ====== Controls ====== */
+.controls {
+	display: flex;
+	gap: 10px;
+	margin-top: 10px;
+}
+
+button {
+	background-color: #333;
+	color: white;
+	border: 1px solid #555;
+	border-radius: 4px;
+	padding: 6px 12px;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+button:hover {
+	background-color: #444;
+	transform: translateY(-1px);
+}
+
+button:active {
+	background-color: #555;
+	transform: translateY(0);
+}
+
+/* ====== Title ====== */
+h2 {
+	font-size: 1.5rem;
+	letter-spacing: 0.5px;
+	margin-bottom: 10px;
+}
